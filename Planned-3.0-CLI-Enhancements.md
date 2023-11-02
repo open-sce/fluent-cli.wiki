@@ -1,4 +1,4 @@
-Sending most commands with missing switches results in a Java stack trace getting printed to the screen. For example: the `domino job logs` command currently requires the jobId parameter to be specified as a name-value pair, e.g. `domino job logs jobId=12345`. When the jobId parameter is not supplied, the following is displayed:
+Prior to the 3.0 release, submitting commands with missing switches results in a Java stack trace getting printed to the screen. For example: the `domino job logs` command currently requires the jobId parameter to be specified as a name-value pair, e.g. `domino job logs jobId=12345`. When the jobId parameter is not supplied, the following is displayed:
 ```bash
 mharnish@jachin:~/prj/fluent-cli/target$ ./domino-cli-3.0.0-SNAPSHOT-runner job logs
 java.lang.RuntimeException: java.lang.NullPointerException: Missing the required parameter 'jobId' when calling 'job logs'.
