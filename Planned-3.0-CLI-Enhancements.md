@@ -35,6 +35,7 @@ Unlike the `job logs` command above, the `user add-credentials github` command:
 - does not dump a messy stack trace to the screen
 - prints the usage, and
 - the usage includes an informative usage clause that:
+        - includes switches inherited from its parent, e.g. `[-k=<apiKey>]` 
 	- differentiates required parameters (e.g. `-name=<nameOption>`) from optional ones (e.g. `[-t=<timeoutSeconds>]`)
 	- specifies two alternatives - passing in a private key or PAT - and indicates that one of them is required - but only one can be specified: `((--privateKey=<privateKey> [--passphrase=<passphrase>]) | --pat=<token>)`
 
